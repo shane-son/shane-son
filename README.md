@@ -12,7 +12,7 @@
 
 ## Portfolio
 
-[웹 포트폴리오 바로가기](https://shane-son.github.io/)
+[웹 포트폴리오 바로가기](https://shane-son.github.io/?v=20261127)
 
 ## Projects
 
