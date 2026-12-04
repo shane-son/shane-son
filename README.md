@@ -8,7 +8,7 @@
 
 ## Portfolio
 
-[웹 포트폴리오](https://shane-son.github.io/?v=20261204) · [물류 프로젝트 상세 분석](https://shane-son.github.io/logistics-data-analysis/?v=20261204#project)
+[웹 포트폴리오](https://shane-son.github.io/?v=20261204) 
 
 ## Projects
 
